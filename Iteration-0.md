@@ -12,6 +12,6 @@
 | API: Create a database and fill it with real teams and their respective players                 |                       |                                   |        8    |            |
 | Standup                 |                       |                                   |        1    |           |
 | …                                                  | …                     | …                                 | …           | …           |
-|                                                    |                       | Summa                             |      22     |          |
-|                                                    |                       | Tid sedan föregående iteration    |             | 0          |
-|                                                    |                       | Tid totalt i projektet            |             |           |
+|                                                    |                       | Sum                             |      22     |          |
+|                                                    |                       | Time from previous iteration    |             | 0          |
+|                                                    |                       | Total time spent in project           |             |           |
