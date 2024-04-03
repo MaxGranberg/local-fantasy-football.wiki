@@ -3,7 +3,7 @@
 I have chosen to handle my functional requirements as issues: https://github.com/MaxGranberg/Local-Fantasy-Football/issues Here will also the product backlog with all the issues be and contains everything that needs to be done in the project. Before each iteration the most prioritized issues will be chosen and worked on during the week. The backlog will be updated with new issues continuously.\
 \
 More specific issues/requirements to the project and its part will be in the product backlog and not in this document. For example, the issues regarding my API will be mentioned in the backlog with a link to the API project and its own issues that are more specific.
-\
+
 
 ## 2. Non-functional Product Requirements
 
