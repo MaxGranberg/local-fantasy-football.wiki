@@ -3,8 +3,9 @@
 | Task                                    | Requirement                  | Test status                        | Estimated time | Actual time (h) |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Create MVP frontend for client to give feedback on                |                       |                                   |        8    |            
+| Make it possible to register and login                |     [Issue #2](https://github.com/MaxGranberg/local-fantasy-football/issues/2)                  |                                   |        2    |      0    |
 | Standup                 |                       |                                   |        1    |      1    |
 | …                                                  | …                     | …                                 | …           | …           |
-|                                                    |                       | Sum                             |      9    |          |
+|                                                    |                       | Sum                             |      11    |          |
 |                                                    |                       | Time from previous iteration    |             | 46          |
 |                                                    |                       | Total time spent in project           |             |     46    |
