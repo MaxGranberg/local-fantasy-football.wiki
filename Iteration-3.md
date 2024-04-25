@@ -2,9 +2,10 @@
 
 | Task                                    | Requirement                  | Test status                        | Estimated time | Actual time (h) |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Make it possible for user to create fantasy team                |         [Issue #3](https://github.com/MaxGranberg/local-fantasy-football/issues/3)              |                                   |        8    |           
+| Make it possible for user to create fantasy team                |         [Issue #3](https://github.com/MaxGranberg/local-fantasy-football/issues/3)              |                                   |        8    |     6      
+| Show the standings based on users total score                |         [Issue #4](https://github.com/MaxGranberg/local-fantasy-football/issues/4)              |                                   |        1    |           1
 | Standup                 |                       |                                   |        1    |          |
 | …                                                  | …                     | …                                 | …           | …           |
-|                                                    |                       | Sum                             |      9   |          |
+|                                                    |                       | Sum                             |      10   |          |
 |                                                    |                       | Time from previous iteration    |             | 57          |
 |                                                    |                       | Total time spent in project           |             |     57    |
