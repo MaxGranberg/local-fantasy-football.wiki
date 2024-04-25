@@ -7,6 +7,6 @@
 | Show the standings of the real  life teams                |         [Issue #6](https://github.com/MaxGranberg/local-fantasy-football/issues/6)             |                                   |        1    |           
 | Standup                 |                       |                                   |        1    |          |
 | …                                                  | …                     | …                                 | …           | …           |
-|                                                    |                       | Sum                             |      10   |          |
+|                                                    |                       | Sum                             |      11  |          |
 |                                                    |                       | Time from previous iteration    |             | 57          |
 |                                                    |                       | Total time spent in project           |             |     57    |
