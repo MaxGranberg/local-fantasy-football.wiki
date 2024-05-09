@@ -2,9 +2,10 @@
 
 | Task                                    | Requirement                  | Test status                        | Estimated time | Actual time (h) |
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
-| Make it possible foradmin to update player points                |                       |                                   |        6    |           
+| Add an admin dashboard                |                       |                                   |        2    | 
+| Make it possible for admin to update player points                |                       |                                   |        5    |           
 | Standup                 |                       |                                   |        1    |          |
 | …                                                  | …                     | …                                 | …           | …           |
-|                                                    |                       | Sum                             |      7  |          |
+|                                                    |                       | Sum                             |      8  |          |
 |                                                    |                       | Time from previous iteration    |             | 68          |
 |                                                    |                       | Total time spent in project           |             |     68    |
