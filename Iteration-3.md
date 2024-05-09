@@ -8,6 +8,6 @@
 | Show the upcoming fixtures for the real life teams                |         [Issue #5](https://github.com/MaxGranberg/local-fantasy-football/issues/5)|                                   |        2    |    2      
 | Standup                 |                       |                                   |        1    |    1      |
 | …                                                  | …                     | …                                 | …           | …           |
-|                                                    |                       | Sum                             |      13  |          |
+|                                                    |                       | Sum                             |      13  |     11     |
 |                                                    |                       | Time from previous iteration    |             | 57          |
 |                                                    |                       | Total time spent in project           |             |     68    |
