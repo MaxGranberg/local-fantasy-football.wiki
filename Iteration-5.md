@@ -6,5 +6,5 @@
 | Standup                 |                       |                                   |        1    |          |
 | …                                                  | …                     | …                                 | …           | …           |
 |                                                    |                       | Sum                             |      7  |          |
-|                                                    |                       | Time from previous iteration    |             | 57          |
-|                                                    |                       | Total time spent in project           |             |     57    |
+|                                                    |                       | Time from previous iteration    |             | 68          |
+|                                                    |                       | Total time spent in project           |             |     68    |
