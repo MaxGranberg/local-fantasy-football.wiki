@@ -610,9 +610,9 @@ Input:
 Output:
 1. Sidan "Results and Fixtures" visas.
 
-#### Testfall 8.2: Visa de senaste resultaten och kommande matcher
+#### Testfall 8.2: Visa kommande matcher
 
-Se till att systemet korrekt visar de senaste resultaten och kommande matcher för riktiga lag.
+Se till att systemet korrekt visar kommande matcher för riktiga lag.
 
 Förutsättningar:
 1. Användaren är autentiserad.
@@ -621,12 +621,12 @@ Input:
 1. Navigera till "Results and Fixtures" från navigationsmenyn.
 
 Output:
-1. De senaste resultaten och kommande matcher visas.
-2. Ligaställningen för de riktiga lagen visas.
+1. Kommande matcher visas.
+2. Ligaställningen/tabellen för de riktiga lagen visas.
 
-#### Testfall 8.3: Välj ett lag för att se tidigare och kommande matcher
+#### Testfall 8.3: Välj ett lag för att se deras resultat och kommande matcher
 
-Se till att användaren kan välja ett lag och se alla tidigare och kommande matcher för det laget.
+Se till att användaren kan välja ett lag och se alla tidigare resultat och kommande matcher för det laget.
 
 Förutsättningar:
 1. Användaren är autentiserad.
@@ -636,7 +636,7 @@ Input:
 2. Välj ett lag från listan.
 
 Output:
-1. En lista med alla tidigare och kommande matcher för det valda laget visas.
+1. En lista med alla tidigare resultat och kommande matcher för det valda laget visas.
 
 #### Testfall 8.4: Klicka på resultat, matcher eller lag för att se mer information
 
