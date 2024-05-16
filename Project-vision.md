@@ -20,7 +20,7 @@ Fantasy sport games are, as I mentioned earlier, growing for each year and there
 * The application will also show results from the most recent matches played.
 
 ### Technology
-* **Frontend:** React, HTML, CSS, Bootstrap for a dynamic and responsive user interface.
+* **Frontend:** React, HTML, CSS, Tailwind for a dynamic and responsive user interface.
 * **Backend:** Node.js, Express for efficient server-side logic.
 * **Database:** MongoDB Atlas for flexible data storage and easy scalability.
 * **Production enviroment:** Heroku for streamlined deployment and scalability.
