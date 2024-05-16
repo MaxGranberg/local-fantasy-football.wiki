@@ -45,3 +45,82 @@ En användare är autentiserad. UC1
 * 4a. Uppgifterna kunde inte registreras (användarnamnet används redan, felaktigt användarnamnsformat, felaktigt lösenordsformat, felaktigt e-mailformat).
 * Systemet presenterar ett felmeddelande.
 * Steg 2 i huvudscenario.
+
+## UC4 Skapa och hantera fantasylag
+
+### Huvudscenario
+
+1. Börjar när en autentiserad användare vill skapa ett nytt fantasylag eller hantera ett befintligt.
+2. Användaren navigerar till "MyTeam" från navigationsmenyn.
+3. Systemet frågar efter lagets namn om det inte redan finns.
+4. Användaren tillhandahåller lagets namn om det inte redan finns.
+5. Systemet sparar lagets namn temporärt om det inte redan finns.
+6. Systemet presenterar en lista över tillgängliga spelare uppdelade efter position och lag.
+7. Användaren väljer spelare till sitt fantasylag (exakt 11 spelare totalt, med korrekt antal per position).
+8. Användaren sparar laget.
+9. Systemet kontrollerar att laget uppfyller alla krav (t.ex. exakt 11 spelare, korrekt antal spelare per position).
+10. Systemet sparar laget och presenterar ett meddelande om att det lyckades.
+
+### Alternativa scenarier
+
+* 10a. Laget kunde inte sparas (lagets namn är inte ifyllt, ej exakt 11 spelare, fel antal spelare på en position).
+  1. Systemet presenterar ett felmeddelande.
+  2. Steg 3 i huvudscenario.
+
+## UC5 Ta bort och ersätta spelare från fantasylag
+
+### Förutsättningar
+
+Användaren är på "MyTeam" sidan och har ett fantasylag. UC4
+
+### Huvudscenario
+
+1. Börjar när en användare vill ta bort en spelare från sitt fantasylag.
+2. Systemet presenterar laguppställningen.
+3. Användaren väljer en spelare att ta bort.
+4. Systemet tar bort spelaren från laget temporärt och uppdaterar laguppställningen.
+5. Användaren väljer en ersättningsspelare från listan över tillgängliga spelare.
+6. Systemet lägger till ersättningsspelaren till laget temporärt och uppdaterar laguppställningen.
+7. Användaren sparar laget.
+8. Systemet sparar laget och presenterar ett meddelande om att det lyckades.
+
+### Alternativa scenarier
+
+* 4a. Spelaren kunde inte tas bort (ex. spelaren är den enda målvakten och användaren försöker ersätta med en spelare som har en annan position, laget har inte minst antal spelare i den positionen).
+  1. Systemet presenterar ett felmeddelande.
+  2. Steg 2 i huvudscenario.
+* 6a. Ersättningsspelaren kunde inte läggas till (laget har redan maximalt antal spelare i den positionen, spelaren är redan i laget).
+  1. Systemet presenterar ett felmeddelande.
+  2. Steg 5 i huvudscenario.
+
+## UC6 Spara fantasylag
+
+### Förutsättningar
+
+Användaren är på "MyTeam" sidan och har gjort ändringar i sitt fantasylag. UC4 eller UC5
+
+### Huvudscenario
+
+1. Börjar när en användare vill spara sitt fantasylag.
+2. Systemet kontrollerar att laget uppfyller alla krav (t.ex. exakt 11 spelare, korrekt antal spelare per position).
+3. Systemet sparar laget och presenterar ett meddelande om att det lyckades.
+
+### Alternativa scenarier
+
+* 2a. Laget uppfyller inte alla krav.
+  1. Systemet presenterar ett felmeddelande med detaljer om vad som saknas eller är felaktigt.
+  2. Användaren korrigerar laget.
+  3. Steg 1 i huvudscenario.
+
+## UC7 Visa lagets poäng och ligaställning
+
+### Förutsättningar
+
+Användaren har ett sparat fantasylag. UC4 och UC6
+
+### Huvudscenario
+
+1. Börjar när en användare vill se poängen för sitt fantasylag och ligaställningen.
+2. Användaren navigerar till "League Standings" från navigationsmenyn.
+3. Systemet hämtar poäng för alla fantasylag i ligan.
+4. Systemet presenterar totalpoängen för laget samt ligaställningen med alla fantasylag.
