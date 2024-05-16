@@ -48,5 +48,5 @@
 
 ----
 
-## API Postman testing
+## API Postman testning
 ![Skärmbild (107)](https://github.com/MaxGranberg/local-fantasy-football/assets/112490283/bee6828b-0b10-4050-9e70-ac11c3a1be67)
