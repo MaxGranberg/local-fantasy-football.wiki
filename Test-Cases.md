@@ -111,3 +111,57 @@ Output:
 3. En knapp för att logga ut visas.
 4. Inget formulär för inloggning visas.
 5. Ingen feedback visas.
+
+----
+
+### Testfall för UC2: Logga ut en autentiserad användare
+
+#### Testfall 2.1: Lyckad utloggning
+
+Se till att en autentiserad användare kan logga ut framgångsrikt.
+
+Förutsättningar:
+1. Användaren är inloggad.
+
+Input:
+
+1. Tryck på "Logga ut"-knappen.
+
+Output:
+
+1. Användaren omdirigeras till startsidan med inloggningsformuläret.
+2. Formulär för inloggning visas med fält för användarnamn och lösenord.
+
+#### Testfall 2.2: Inloggad i annat fönster efter utloggning i ett fönster
+
+Se till att användaren loggas ut från alla fönster och tabbar i samma webbläsare.
+
+Förutsättningar:
+1. Användaren är inloggad i flera fönster eller tabbar i samma webbläsare.
+
+Input:
+
+1. Logga ut från ett av fönstren eller tabbarna (Testfall 2.1).
+2. Försök att använda applikationen i ett annat fönster eller tabb.
+
+Output:
+
+1. Användaren omdirigeras till startsidan med inloggningsformuläret i alla fönster och tabbar.
+2. Formulär för inloggning visas med fält för användarnamn och lösenord i alla fönster och tabbar.
+
+#### Testfall 2.3: Inloggad efter uppdatering av sidan
+
+Se till att användaren inte är inloggad efter att ha uppdaterat sidan efter utloggning.
+
+Förutsättningar:
+1. Användaren har loggat ut (Testfall 2.1).
+
+Input:
+
+1. Uppdatera sidan.
+
+Output:
+
+1. Sidan laddas om.
+2. Formulär för inloggning visas med fält för användarnamn och lösenord.
+
