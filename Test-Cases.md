@@ -289,11 +289,9 @@ Förutsättningar:
 1. Användaren är autentiserad.
 
 Input:
-
 1. Navigera till "MyTeam" från navigationsmenyn.
 
 Output:
-
 1. Sidan "MyTeam" visas.
 2. Om användaren inte har ett lag, visas ett formulär för att ange lagets namn.
 3. Om användaren redan har ett lag, visas lagets namn och en lista över lagets spelare.
@@ -307,13 +305,11 @@ Förutsättningar:
 2. Användaren har inget befintligt lag.
 
 Input:
-
 1. Ange lagets namn "MittFantastiskaLag".
-2. Välj exakt 11 spelare, med korrekt antal per position (1 målvakt, 4 försvarare, 4 mittfältare, 2 anfallare som exempel).
+2. Välj exakt 11 spelare, med korrekt antal per position.
 3. Tryck på "Spara laget"-knappen.
 
 Output:
-
 1. Meddelande "Laget sparades framgångsrikt!" visas.
 2. Listan över lagets spelare uppdateras med de valda spelarna.
 
@@ -326,13 +322,11 @@ Förutsättningar:
 2. Användaren har redan ett lag.
 
 Input:
-
 1. Navigera till "MyTeam" från navigationsmenyn.
 2. Ta bort och lägg till spelare för att uppnå exakt 11 spelare totalt.
 3. Tryck på "Spara laget"-knappen.
 
 Output:
-
 1. Meddelande "Laget sparades framgångsrikt!" visas.
 2. Listan över lagets spelare uppdateras med de ändrade spelarna.
 
@@ -345,13 +339,11 @@ Förutsättningar:
 2. Användaren har inget lag.
 
 Input:
-
 1. Ange lagets namn "MittFantastiskaLag".
 2. Välj inga spelare.
 3. Tryck på "Spara laget"-knappen.
 
 Output:
-
 1. Meddelande "Du måste välja exakt 11 spelare." visas.
 2. Formulär för att välja spelare visas igen.
 
@@ -364,13 +356,11 @@ Förutsättningar:
 2. Användaren har inget lag.
 
 Input:
-
 1. Ange lagets namn "MittFantastiskaLag".
 2. Välj spelare med felaktigt antal per position (t.ex. 2 målvakter, 2 försvarare, 4 mittfältare, 3 anfallare).
 3. Tryck på "Spara laget"-knappen.
 
 Output:
-
 1. Meddelande "Felaktigt antal spelare per position." visas.
 2. Formulär för att välja spelare visas igen.
 
@@ -383,32 +373,80 @@ Förutsättningar:
 2. Användaren har inget lag.
 
 Input:
-
 1. Lämna fältet för lagnamn tomt.
 2. Välj exakt 11 spelare med korrekt antal per position.
 3. Tryck på "Spara laget"-knappen.
 
 Output:
-
 1. Meddelande "Du måste ange ett lagnamn." visas.
 2. Formulär för att ange lagnamn visas igen.
 
-#### Testfall 4.7: Lyckad uppdatering av fantasylag
+---
 
-Se till att en användare kan uppdatera ett befintligt lag med nya spelare.
+### Testfall för UC5: Ta bort och ersätta spelare från fantasylag
+
+#### Testfall 5.1: Ta bort en spelare från fantasylag
+
+Se till att en användare kan ta bort en spelare från sitt fantasylag.
 
 Förutsättningar:
 1. Användaren är autentiserad.
-2. Användaren har redan ett lag.
+2. Användaren har ett befintligt lag.
 
 Input:
-
 1. Navigera till "MyTeam" från navigationsmenyn.
-2. Byt ut en spelare mot en annan spelare av samma position.
+2. Välj en spelare att ta bort.
+
+Output:
+1. Systemet tar bort spelaren temporärt och uppdaterar laguppställningen.
+
+#### Testfall 5.2: Ersätta en borttagen spelare med en annan spelare från listan över tillgängliga spelare
+
+Se till att en användare kan ersätta en borttagen spelare med en annan spelare.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har ett befintligt lag.
+3. En spelare har tagits bort från laget (Testfall 5.1).
+
+Input:
+1. Välj en ersättningsspelare från listan över tillgängliga spelare.
+2. Tryck på "Spara laget"-knappen.
+
+Output:
+1. Systemet lägger till ersättningsspelaren temporärt och uppdaterar laguppställningen.
+2. Meddelande "Laget uppdaterades framgångsrikt!" visas.
+3. Listan över lagets spelare uppdateras med den nya spelaren.
+
+#### Testfall 5.3: Misslyckad borttagning eller ersättning av spelare som bryter mot laguppställningsregler
+
+Se till att en användare inte kan ta bort eller ersätta en spelare om det bryter mot laguppställningsreglerna (t.ex. att försöka ta bort den enda målvakten och ersätta den med en försvarare).
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har ett lag med exakt en målvakt.
+
+Input:
+1. Ta bort den enda målvakten.
+2. Försök att ersätta en målvakt med en försvarare.
 3. Tryck på "Spara laget"-knappen.
 
 Output:
+1. Meddelande "Du måste ha exakt 1 målvakt i ditt lag." visas.
+2. Laguppställningen uppdateras inte.
 
-1. Meddelande "Laget uppdaterades framgångsrikt!" visas.
-2. Listan över lagets spelare uppdateras med de nya spelarna.
+#### Testfall 5.4: Misslyckad ersättning med en spelare som redan finns i laget
+
+Se till att en användare inte kan lägga till en spelare som redan finns i laget.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har ett befintligt lag.
+
+Input:
+1. Försök att ersätta en spelare med en annan spelare som redan finns i laget.
+
+Output:
+1. Meddelande "Denna spelare finns redan i ditt lag." visas.
+2. Laguppställningen uppdateras inte.
 
