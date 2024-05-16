@@ -450,3 +450,63 @@ Output:
 1. Meddelande "Denna spelare finns redan i ditt lag." visas.
 2. Laguppställningen uppdateras inte.
 
+----
+
+### Testfall för UC6: Spara fantasylag
+
+#### Förutsättningar
+
+Användaren är på "MyTeam" sidan och har gjort ändringar i sitt fantasylag. (UC4 eller UC5)
+
+#### Huvudscenario
+
+#### Testfall 6.1: Lyckad lagring av fantasylag
+
+Se till att en användare kan spara sitt fantasylag när alla krav är uppfyllda.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har ett lag med exakt 11 spelare, med korrekt antal per position.
+
+Input:
+1. Tryck på "Spara laget"-knappen.
+
+Output:
+1. Meddelande "Laget sparades framgångsrikt!" visas.
+2. Listan över lagets spelare uppdateras om det behövs.
+
+#### Alternativa scenarier
+
+#### Testfall 6.2: Misslyckad lagring av fantasylag på grund av felaktigt antal spelare per position
+
+Se till att användaren inte kan spara sitt fantasylag om det är fel antal spelare per position.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har gjort ändringar i sitt lag så att det innehåller fel antal spelare per position (ex. 2 målvakter).
+3. "Spara laget"-knappen är aktiverad eftersom det finns exakt 11 spelare.
+
+Input:
+1. Tryck på "Spara laget"-knappen.
+
+Output:
+1. Meddelande "Felaktigt antal spelare per position." visas.
+2. Formulär för att välja spelare visas igen.
+
+#### Testfall 6.3: Misslyckad lagring av fantasylag på grund av tomt lagnamn
+
+Se till att användaren inte kan spara sitt fantasylag utan att ange ett lagnamn.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har gjort ändringar i sitt lag men inte angett ett lagnamn.
+3. "Spara laget"-knappen är aktiverad eftersom det finns exakt 11 spelare.
+
+Input:
+1. Lämna fältet för lagnamn tomt.
+2. Tryck på "Spara laget"-knappen.
+
+Output:
+1. Meddelande "Du måste ange ett lagnamn." visas.
+2. Formulär för att ange lagnamn visas igen.
+
