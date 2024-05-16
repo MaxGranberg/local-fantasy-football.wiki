@@ -1,8 +1,3 @@
-Here you will see how the application looks like!
------
-
-
-
 ![Screenshot_1](https://github.com/MaxGranberg/local-fantasy-football/assets/112490283/e134a3ae-2a0a-4b39-8d1f-ea4cf90de9d4)
 
 ![Screenshot_2](https://github.com/MaxGranberg/local-fantasy-football/assets/112490283/2c38a91f-5216-4bd9-8b15-091146c783cc)
