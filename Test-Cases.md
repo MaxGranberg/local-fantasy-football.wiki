@@ -609,4 +609,83 @@ Input:
 Output:
 1. Användaren omdirigeras till relevant sida på vastergotland.svenskfotboll.se för mer information.
 
+----
 
+### Testfall för UC9: Hantera poäng för spelare (Admin)
+
+#### Förutsättningar
+
+Användaren är autentiserad som administratör.
+
+#### Huvudscenario
+
+#### Testfall 9.1: Navigera till "Admin Dashboard"
+
+Se till att en autentiserad administratör kan navigera till sidan "Admin Dashboard".
+
+Förutsättningar:
+1. Användaren är autentiserad som administratör.
+
+Input:
+1. Navigera till "Admin Dashboard" från navigationsmenyn.
+
+Output:
+1. Sidan "Admin Dashboard" visas.
+
+#### Testfall 9.2: Visa de senaste matchresultaten med länkar
+
+Se till att systemet korrekt visar de senaste matchresultaten med länkar till matchinformation på vastergotland.svenskfotboll.se.
+
+Förutsättningar:
+1. Användaren är autentiserad som administratör.
+
+Input:
+1. Navigera till "Admin Dashboard" från navigationsmenyn.
+
+Output:
+1. En lista med de senaste matchresultaten visas korrekt.
+2. Varje matchresultat innehåller en länk till matchinformation på vastergotland.svenskfotboll.se.
+
+#### Testfall 9.3: Välja en match och visa spelarinformation
+
+Se till att en administratör kan välja en match och se spelarinformation och prestationer från matchen.
+
+Förutsättningar:
+1. Användaren är autentiserad som administratör.
+
+Input:
+1. Navigera till "Admin Dashboard" från navigationsmenyn.
+2. Välj en match från listan.
+
+Output:
+1. Information från den valda matchen visas på vastergotland.svenskfotboll.se.
+
+#### Testfall 9.4: Välja ett lag och visa spelarna
+
+Se till att en administratör kan välja ett lag och se en lista över spelarna i det laget.
+
+Förutsättningar:
+1. Användaren är autentiserad som administratör.
+
+Input:
+1. Navigera till "Admin Dashboard" från navigationsmenyn.
+2. Välj ett lag från listan över tillgängliga lag.
+
+Output:
+1. En lista över spelarna i det valda laget visas korrekt.
+
+#### Testfall 9.5: Ange och spara poäng för spelare
+
+Se till att en administratör kan ange och spara poäng för spelare.
+
+Förutsättningar:
+1. Användaren är autentiserad som administratör.
+2. Administratören har valt ett lag och ser en lista över spelarna.
+
+Input:
+1. Ange poäng för spelare som har tjänat poäng.
+2. Tryck på "Spara poäng"-knappen.
+
+Output:
+1. Meddelande "Poängen sparades framgångsrikt!" visas.
+2. Systemet uppdaterar poängen för alla användares fantasylag som innehåller de uppdaterade spelarna.
