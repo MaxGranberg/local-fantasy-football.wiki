@@ -510,3 +510,103 @@ Output:
 1. Meddelande "Du måste ange ett lagnamn." visas.
 2. Formulär för att ange lagnamn visas igen.
 
+----
+
+### Testfall för UC7: Visa lagets poäng och ligaställning
+
+#### Förutsättningar
+
+Användaren har ett sparat fantasylag. (UC4 och UC6)
+
+#### Huvudscenario
+
+#### Testfall 7.1: Navigera till "League Standings"
+
+Se till att en autentiserad användare kan navigera till sidan "League Standings".
+
+Förutsättningar:
+1. Användaren är autentiserad.
+
+Input:
+1. Navigera till "League Standings" från navigationsmenyn.
+
+Output:
+1. Sidan "League Standings" visas.
+2. Totalpoängen  och ligaställningen för alla användares fantasylag visas.
+
+#### Testfall 7.2: Visa totalpoäng för användarens fantasylag
+
+Se till att systemet korrekt visar totalpoängen för användarens och andra användares fantasylag.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har ett sparat fantasylag.
+
+Input:
+1. Navigera till "League Standings" från navigationsmenyn.
+
+Output:
+1. Totalpoängen för användarens fantasylag och alla andra användares fantasylag visas.
+
+---
+
+### Testfall för UC8: Visa resultat och spelschema
+
+#### Huvudscenario
+
+#### Testfall 8.1: Navigera till "Results and Fixtures"
+
+Se till att en autentiserad användare kan navigera till sidan "Results and Fixtures".
+
+Förutsättningar:
+1. Användaren är autentiserad.
+
+Input:
+1. Navigera till "Results and Fixtures" från navigationsmenyn.
+
+Output:
+1. Sidan "Results and Fixtures" visas.
+
+#### Testfall 8.2: Visa de senaste resultaten och kommande matcher
+
+Se till att systemet korrekt visar de senaste resultaten och kommande matcher för riktiga lag.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+
+Input:
+1. Navigera till "Results and Fixtures" från navigationsmenyn.
+
+Output:
+1. De senaste resultaten och kommande matcher visas.
+2. Ligaställningen för de riktiga lagen visas.
+
+#### Testfall 8.3: Välj ett lag för att se tidigare och kommande matcher
+
+Se till att användaren kan välja ett lag och se alla tidigare och kommande matcher för det laget.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+
+Input:
+1. Navigera till "Results and Fixtures" från navigationsmenyn.
+2. Välj ett lag från listan.
+
+Output:
+1. En lista med alla tidigare och kommande matcher för det valda laget visas.
+
+#### Testfall 8.4: Klicka på resultat, matcher eller lag för att se mer information
+
+Se till att användaren kan klicka på resultat, matcher eller lag för att se mer information på vastergotland.svenskfotboll.se.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+
+Input:
+1. Navigera till "Results and Fixtures" från navigationsmenyn.
+2. Klicka på ett resultat, en match eller ett lag.
+
+Output:
+1. Användaren omdirigeras till relevant sida på vastergotland.svenskfotboll.se för mer information.
+
+
