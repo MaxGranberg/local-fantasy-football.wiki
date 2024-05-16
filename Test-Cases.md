@@ -277,4 +277,138 @@ Output:
 1. Sidan laddas om.
 2. Formulär för inloggning visas med fält för användarnamn och lösenord.
 
+----
+
+### Testfall för UC4: Skapa och hantera fantasylag
+
+#### Testfall 4.1: Navigera till "MyTeam"
+
+Se till att en autentiserad användare kan navigera till sidan "MyTeam".
+
+Förutsättningar:
+1. Användaren är autentiserad.
+
+Input:
+
+1. Navigera till "MyTeam" från navigationsmenyn.
+
+Output:
+
+1. Sidan "MyTeam" visas.
+2. Om användaren inte har ett lag, visas ett formulär för att ange lagets namn.
+3. Om användaren redan har ett lag, visas lagets namn och en lista över lagets spelare.
+
+#### Testfall 4.2: Skapa nytt fantasylag med korrekt namn och spelare
+
+Se till att en användare kan skapa ett nytt fantasylag med korrekt namn och spelare.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har inget befintligt lag.
+
+Input:
+
+1. Ange lagets namn "MittFantastiskaLag".
+2. Välj exakt 11 spelare, med korrekt antal per position (1 målvakt, 4 försvarare, 4 mittfältare, 2 anfallare som exempel).
+3. Tryck på "Spara laget"-knappen.
+
+Output:
+
+1. Meddelande "Laget sparades framgångsrikt!" visas.
+2. Listan över lagets spelare uppdateras med de valda spelarna.
+
+#### Testfall 4.3: Hantera befintligt fantasylag
+
+Se till att en användare kan hantera ett befintligt fantasylag.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har redan ett lag.
+
+Input:
+
+1. Navigera till "MyTeam" från navigationsmenyn.
+2. Ta bort och lägg till spelare för att uppnå exakt 11 spelare totalt.
+3. Tryck på "Spara laget"-knappen.
+
+Output:
+
+1. Meddelande "Laget sparades framgångsrikt!" visas.
+2. Listan över lagets spelare uppdateras med de ändrade spelarna.
+
+#### Testfall 4.4: Misslyckad laghantering med tomt lag
+
+Se till att användaren inte kan spara ett lag utan spelare.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har inget lag.
+
+Input:
+
+1. Ange lagets namn "MittFantastiskaLag".
+2. Välj inga spelare.
+3. Tryck på "Spara laget"-knappen.
+
+Output:
+
+1. Meddelande "Du måste välja exakt 11 spelare." visas.
+2. Formulär för att välja spelare visas igen.
+
+#### Testfall 4.5: Misslyckad laghantering med felaktigt antal spelare per position
+
+Se till att användaren inte kan spara ett lag med felaktigt antal spelare per position.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har inget lag.
+
+Input:
+
+1. Ange lagets namn "MittFantastiskaLag".
+2. Välj spelare med felaktigt antal per position (t.ex. 2 målvakter, 2 försvarare, 4 mittfältare, 3 anfallare).
+3. Tryck på "Spara laget"-knappen.
+
+Output:
+
+1. Meddelande "Felaktigt antal spelare per position." visas.
+2. Formulär för att välja spelare visas igen.
+
+#### Testfall 4.6: Misslyckad laghantering med tomt lagnamn
+
+Se till att användaren inte kan spara ett lag utan lagnamn.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har inget lag.
+
+Input:
+
+1. Lämna fältet för lagnamn tomt.
+2. Välj exakt 11 spelare med korrekt antal per position.
+3. Tryck på "Spara laget"-knappen.
+
+Output:
+
+1. Meddelande "Du måste ange ett lagnamn." visas.
+2. Formulär för att ange lagnamn visas igen.
+
+#### Testfall 4.7: Lyckad uppdatering av fantasylag
+
+Se till att en användare kan uppdatera ett befintligt lag med nya spelare.
+
+Förutsättningar:
+1. Användaren är autentiserad.
+2. Användaren har redan ett lag.
+
+Input:
+
+1. Navigera till "MyTeam" från navigationsmenyn.
+2. Byt ut en spelare mot en annan spelare av samma position.
+3. Tryck på "Spara laget"-knappen.
+
+Output:
+
+1. Meddelande "Laget uppdaterades framgångsrikt!" visas.
+2. Listan över lagets spelare uppdateras med de nya spelarna.
 
