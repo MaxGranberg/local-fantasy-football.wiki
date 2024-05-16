@@ -1,4 +1,4 @@
-Här kommer fokus vara på manuella testfall för de delar som är implementerade (UC1, UC2, UC3, UC4, UC5, UC6, UC7, UC8 och UC9).
+Här kommer fokus vara på manuella testfall för de delar som är implementerade (UC1, UC2, UC3, UC4, UC5, UC6, UC7, UC8 och UC9). Länk till use cases: https://github.com/MaxGranberg/local-fantasy-football/wiki/Use-Cases
 
 ## Manuell testning
 
