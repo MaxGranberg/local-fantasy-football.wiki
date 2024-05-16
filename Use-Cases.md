@@ -124,3 +124,31 @@ Användaren har ett sparat fantasylag. UC4 och UC6
 2. Användaren navigerar till "League Standings" från navigationsmenyn.
 3. Systemet hämtar poäng för alla fantasylag i ligan.
 4. Systemet presenterar totalpoängen för laget samt ligaställningen med alla fantasylag.
+
+## UC8 Visa resultat och spelschema
+
+### Huvudscenario
+
+1. Börjar när en användare vill se de senaste resultaten och kommande matcher för riktiga lag.
+2. Användaren navigerar till "Results and Fixtures" från navigationsmenyn.
+3. Systemet presenterar de senaste resultaten, kommande matcher och ligaställningen.
+4. Användaren kan välja ett lag från en lista för att se alla tidigare och kommande matcher för det laget.
+5. Användaren kan klicka på resultat, matcher eller lag för att se mer information på vastergotland.svenskfotboll.se.
+
+## UC9 Hantera poäng för spelare (Admin)
+
+### Förutsättningar
+
+Användaren är autentiserad som administratör.
+
+### Huvudscenario
+
+1. Börjar när en administratör vill uppdatera poängen för spelare baserat på deras verkliga prestationer.
+2. Administratören navigerar till "Admin Dashboard" från navigationsmenyn.
+3. Systemet presenterar de senaste matchresultaten med länkar till matchinformation på vastergotland.svenskfotboll.se.
+4. Administratören väljer en match och ser spelarinformation och prestationer från matchen.
+5. Administratören navigerar tillbaka till applikationen & admin kontrollpanelen och väljer ett lag från en lista.
+6. Systemet presenterar en lista över spelarna i det valda laget.
+7. Administratören anger poäng för spelare som har tjänat poäng.
+8. Administratören bekräftar och sparar poängen.
+9. Systemet uppdaterar poängen för alla användares fantasylag som innehåller de uppdaterade spelarna och presenterar ett meddelande om att uppdateringen lyckades.
