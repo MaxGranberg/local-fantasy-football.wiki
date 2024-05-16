@@ -4,7 +4,7 @@
 |----------------------------------------------------|-----------------------|-----------------------------------|-------------|-------------|
 | Add an admin dashboard                |                       |                                   |        2    | 2
 | Make it possible for admin to update player points                |                       |                                   |        5    |  5         
-| Standup                 |                       |                                   |        1    |          |
+| Standup                 |                       |                                   |        1    |     1     |
 | …                                                  | …                     | …                                 | …           | …           |
 |                                                    |                       | Sum                             |      8  |          |
 |                                                    |                       | Time from previous iteration    |             | 68          |
