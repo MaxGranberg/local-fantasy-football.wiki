@@ -131,8 +131,8 @@ Användaren har ett sparat fantasylag. UC4 och UC6
 
 1. Börjar när en användare vill se de senaste resultaten och kommande matcher för riktiga lag.
 2. Användaren navigerar till "Results and Fixtures" från navigationsmenyn.
-3. Systemet presenterar de senaste resultaten, kommande matcher och ligaställningen.
-4. Användaren kan välja ett lag från en lista för att se alla tidigare och kommande matcher för det laget.
+3. Systemet presenterar kommande matcher och ligaställningen för de riktiga lagen.
+4. Användaren kan välja ett lag från en lista för att se alla tidigare resultat och kommande matcher för det laget.
 5. Användaren kan klicka på resultat, matcher eller lag för att se mer information på vastergotland.svenskfotboll.se.
 
 ## UC9 Hantera poäng för spelare (Admin)
