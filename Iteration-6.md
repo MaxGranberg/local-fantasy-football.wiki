@@ -9,4 +9,4 @@
 | …                                                  | …                     | …                                 | …           | …           |
 |                                                    |                       | Sum                             |      8  |     8     | 
 |                                                    |                       | Time from previous iteration    |             | 84          |
-|                                                    |                       | Total time spent in project           |             |     93    |
+|                                                    |                       | Total time spent in project           |             |     92    |
