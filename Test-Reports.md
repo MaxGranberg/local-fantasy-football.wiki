@@ -50,3 +50,8 @@
 
 ## API Postman testning
 ![Skärmbild (107)](https://github.com/MaxGranberg/local-fantasy-football/assets/112490283/bee6828b-0b10-4050-9e70-ac11c3a1be67)
+
+----
+Automated unit tests of components
+![Skärmbild 2024-05-21 135754](https://github.com/MaxGranberg/local-fantasy-football/assets/112490283/188ba29c-7933-49ae-80a4-016038139c5a)
+
